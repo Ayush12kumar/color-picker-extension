@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Color Picker Extension",
+  "version": "1.0",
+  "description": "Pick colors from any webpage using EyeDropper API",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "clipboardWrite",
+    "tabs"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "picker_16.png",
+      "48": "picker_32.png",
+      "128": "icon.png"
+    }
+  }
+}
